@@ -12,6 +12,7 @@ def problems(h):
     if m: p.append("delete this whole line and its section, it is not from the idea: " + m.group(0).strip()[:200])
     if "2024" in h or "2025" in h: p.append("copyright year must be 2026")
     if re.search(r"gallery|meme|artwork|<img|(art|image|meme|photo|link) ?[0-9]|group link|coming soon|click here", h, re.I): p.append("remove gallery, memes, artwork, img and placeholder labels like Art 1 or Link 1, including their CSS and nav links; keep only real content from the idea")
+    if re.search(r"YOUR_|pip install|pkg install|npm install|<button|demo.html|agentry --", h, re.I): p.append("remove invented install or run commands, placeholder text like YOUR_KEY, buttons that do nothing and links to pages that do not exist; the idea gave none")
     if re.search(r"testimonial|<blockquote|voices|project (one|two|three)", h, re.I): p.append("remove testimonials and fake project cards")
     if re.search(r"<form|<svg", h, re.I): p.append("remove forms, svg icons and decorative shapes")
     if "<button" in h.lower(): p.append("remove buttons that do nothing, use plain text")
