@@ -21,4 +21,5 @@ print(issues)
 fixed = build("Fix every listed problem and output the FULL page. " + RULES, "PROBLEMS:\n" + issues + "\n\nHTML:\n" + html)
 open("site.html", "w").write(fixed)
 print("saved site.html", len(fixed))
+open("idea.txt", "w").write(idea)
 import runner
