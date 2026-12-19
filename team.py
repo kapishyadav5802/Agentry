@@ -2,7 +2,7 @@ from planner import ask, PLANNER
 
 RULES = ("ONE self-contained HTML file, inline CSS, mobile friendly, no JavaScript, "
          "no images, dark text on light background. Do not invent people, quotes, "
-         "emails, apps or facts; use only what the idea says. NO testimonials or quotes, NO forms, NO social icons, NO decorative shapes, NO project or app cards unless the idea lists them. Under 120 lines. Output only code.")
+         "emails, apps or facts; use only what the idea says. Write ONLY facts that appear in the idea: no degree branch, years, hobbies, interests, skills or personal descriptions unless the idea says them. NO testimonials or quotes, NO forms, NO social icons, NO decorative shapes, NO project or app cards unless the idea lists them. Under 120 lines. Output only code.")
 
 def build(system, user):
     for _ in range(3):
