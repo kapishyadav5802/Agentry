@@ -2,7 +2,7 @@ from planner import ask, PLANNER
 
 RULES = ("ONE self-contained HTML file, inline CSS, mobile friendly, no JavaScript, "
          "no images, dark text on light background. Do not invent people, quotes, "
-         "emails, apps or facts; use only what the idea says. Write ONLY facts that appear in the idea: no degree branch, years, hobbies, interests, skills or personal descriptions unless the idea says them. NO testimonials or quotes, NO forms, NO social icons, NO decorative shapes, NO project or app cards unless the idea lists them. Under 120 lines. Output only code.")
+         "emails, apps or facts; use only what the idea says. Write ONLY facts that appear in the idea: no degree branch, years, hobbies, interests, skills or personal descriptions unless the idea says them. NO testimonials or quotes, NO forms, NO social icons, NO decorative shapes, NO project or app cards unless the idea lists them. Under 120 lines. Match the page size to the idea: a short idea gets only 2-3 short sections, fewer is better. NO text like Link 1, Group Link, Coming soon or Click here. NEVER write that fans share, join or submit anything. NO <img> tags, NO photo gallery, NO Instagram/Twitter/Facebook links unless the idea gives the exact account, NO section where fans submit or share anything. Text on solid backgrounds only, never over gradients or splits. Include <meta name=viewport content='width=device-width,initial-scale=1'> and CSS: *{box-sizing:border-box} h1,h2,p{overflow-wrap:anywhere} h1{font-size:clamp(1.6rem,8vw,3rem)}. No fixed pixel widths. Output only code.")
 
 def build(system, user):
     for _ in range(3):
